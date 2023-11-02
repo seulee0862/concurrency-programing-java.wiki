@@ -7,23 +7,25 @@ Instance, Progcess, Contxext : Promgram이 실행된 상태로 여기서는 모�
 - Code : CPU에서 실행되는 프로그램 명령
 - Heap : Application에 필요한 데이터 저장
 - MainThread : Stack, Instruction Pointer로 Thread별로 독립적으로 구성되며 기본적으로 1개존재하며 Thread추가 가능
+  - Stack : 메모레이 저장되며 지역 변수 저장, 기능의 실행
+  - Instruction Pointer : 실행명령어의 주소를 가리키는 역할
 
-### MainTread or Thread 구성
-- Stack : 메모레이 저장되며 지역 변수 저장, 기능의 실행
-- Instruction Pointer : 실행명령어의 주소를 가리키는 역할
+### Context Switch
+- CPU의 Thread교체시 사용되는 비용
 
-### Context Switch : CPU의 Thread교체시 사용되는 비용
+### Thrashing
+- 병행성을 얻는데 사용된 Context Switch의 비용이 실제 생산작업관리보다 더 많이 사용된 경우
 
-### Thrashing : 병행성을 얻는데 사용된 Context Switch의 비용이 실제 생산작업관리보다 더 많이 사용된 경우
+### Epoch
+- 스레드가 생성된 시간이나 특정 작업을 시작한 시간 등으로 정의
 
-### Epoch : 스레드가 생성된 시간이나 특정 작업을 시작한 시간 등으로 정의
+### Dynamic Priority
+- 스레드가 실행시간을 할당 받기 위한 우선순위로 Static Priority, Bonus로 구성
+  - Static Proirity : 프로그래머가 정하는 우선순위
+  - Bonus : 각각의 epoch마다 운영체제거 조절되며 음수도 될 수 있다.
 
-### Dynamic Priority : 스레드가 실행시간을 할당 받기 위한 우선순위로 Static Priority, Bonus로 구성
-- Static Proirity : 프로그래머가 정하는 우선순위
-- Bonus : 각각의 epoch마다 운영체제거 조절되며 음수도 될 수 있다.
-
-생각해보기) 멀티 스레드 아키텍처 vs 멀티 프로세스 아키텍처
+### 멀티 스레드 아키텍처 vs 멀티 프로세스 아키텍처
 - 프로세스 내의 Thread의 Context Switch < 서로다른 프로세스 간의 Thread의 Context Switch
 - 하나의 Thread 마비시 모든 Thread마비
-...
+- ...
 ---
