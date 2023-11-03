@@ -2,7 +2,8 @@
 
 Instance, Progcess, Contxext : Promgram이 실행된 상태로 여기서는 모두 동일한 개념으로 간주  
 
-### PID 메타데이터 구성
+### PCB 메타데이터 구성
+- PID : Process ID
 - Files : Apllication이 읽고 쓰는 파일
 - Code : CPU에서 실행되는 프로그램 명령
 - Heap : Application에 필요한 데이터 저장
