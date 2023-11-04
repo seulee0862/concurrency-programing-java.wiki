@@ -1,2 +1,4 @@
 
-[Thread 조정](https://github.com/seulee0862/concurrency-programing-java/wiki/Thread-%EC%A1%B0%EC%A0%95)
+- [Thread 조정](https://github.com/seulee0862/concurrency-programing-java/wiki/Thread-%EC%A1%B0%EC%A0%95)
+
+- [운영체제 기초](https://github.com/seulee0862/concurrency-programing-java/wiki/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C-%EA%B8%B0%EC%B4%88)
